@@ -1,0 +1,119 @@
+/* Nusantara Atlas — pale mint-grey, ink, sea-teal and coral-red.
+   System sans throughout, tight tracking, big numerals, thin rules. */
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: #f2f5f3;
+  color: #14201e;
+  font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif;
+  letter-spacing: -0.01em;
+}
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+a { color: #0e6b5c; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+a:hover { color: #d9481c; }
+
+/* Header */
+header { background: #14201e; color: #f2f5f3; border-bottom: 3px solid #0e6b5c; }
+.head-row { display: flex; align-items: baseline; gap: 24px; flex-wrap: wrap; padding-top: 14px; padding-bottom: 14px; }
+.brand { color: #f2f5f3; font-weight: 800; font-size: 21px; letter-spacing: -0.03em; text-decoration: none; white-space: nowrap; }
+.brand:hover { color: #f2f5f3; }
+.brand-mark { color: #d9481c; }
+nav { display: flex; gap: 4px; flex-wrap: wrap; }
+nav a { color: #b9c6c0; text-decoration: none; font-size: 14px; font-weight: 600; padding: 4px 9px; border-radius: 4px; }
+nav a:hover { color: #fff; background: #22332f; }
+nav a.active { color: #fff; background: #0e6b5c; }
+
+/* Main */
+main { padding: 20px 20px 40px; }
+h1 { font-size: 34px; letter-spacing: -0.04em; line-height: 1.1; margin: 0 0 6px; }
+h2 { font-size: 21px; letter-spacing: -0.02em; margin: 0 0 8px; }
+h3 { font-size: 15px; margin: 14px 0 6px; color: #3c4a46; }
+.lede { font-size: 18px; line-height: 1.5; color: #33413d; max-width: 62ch; margin: 0 0 14px; }
+.intro { color: #33413d; margin: 0 0 12px; max-width: 70ch; }
+.next { margin-top: 22px; font-size: 15px; }
+.cite { font-size: 13px; color: #5a6b66; margin: 10px 0 0; line-height: 1.5; }
+
+/* Stat cards */
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 0 0 16px; }
+.stat { background: #fff; border: 1px solid #d7dedb; border-top: 3px solid #0e6b5c; border-radius: 6px; padding: 10px 14px; }
+.stat:nth-child(3n) { border-top-color: #d9481c; }
+.stat-label { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #5a6b66; }
+.stat-value { font-size: 28px; font-weight: 800; letter-spacing: -0.04em; line-height: 1.15; margin: 6px 0 2px; }
+.stat-note { font-size: 12.5px; color: #5a6b66; line-height: 1.4; }
+
+/* Cards and sections */
+.card { background: #fff; border: 1px solid #d7dedb; border-radius: 6px; padding: 14px 20px; margin: 0 0 20px; }
+.chart { width: 100%; height: 170px; display: block; }
+.donut { width: 280px; height: 280px; display: block; }
+.donut-wrap { display: flex; gap: 28px; align-items: center; flex-wrap: wrap; }
+.legend { list-style: none; margin: 0; padding: 0; }
+.legend li { margin: 8px 0; font-size: 15px; }
+.swatch { display: inline-block; width: 12px; height: 12px; border-radius: 2px; margin-right: 8px; vertical-align: -1px; }
+
+/* Definition pairs */
+.pairs { margin: 0; }
+.pairs div { display: flex; justify-content: space-between; gap: 16px; padding: 9px 0; border-top: 1px solid #e3e8e6; }
+.pairs div:first-child { border-top: 0; }
+.pairs dt { color: #33413d; }
+.pairs dd { margin: 0; font-weight: 700; text-align: right; white-space: nowrap; }
+
+/* Controls */
+.control-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 0 0 12px; }
+.control-label { font-weight: 700; font-size: 14px; }
+.control-note { font-size: 13px; color: #5a6b66; flex-basis: 100%; }
+.control-row button { font: inherit; font-size: 14px; font-weight: 600; padding: 7px 12px; border-radius: 5px; border: 1px solid #0e6b5c; background: #fff; color: #0e6b5c; cursor: pointer; }
+.control-row button:hover { background: #e3efec; }
+.control-row button.active { background: #0e6b5c; color: #fff; }
+.filter-label { font-weight: 700; font-size: 14px; display: flex; align-items: center; gap: 8px; }
+.filter-label input { font: inherit; font-size: 14px; padding: 7px 10px; border: 1px solid #b9c6c0; border-radius: 5px; background: #fff; color: #14201e; width: 220px; }
+
+/* Bars */
+.bars { list-style: none; margin: 0; padding: 0; }
+.bars li { margin: 12px 0; }
+.bar-head { display: flex; justify-content: space-between; gap: 12px; font-size: 14.5px; margin-bottom: 4px; }
+.bar-head strong { font-size: 15px; }
+.bar-track { height: 12px; background: #e3e8e6; border-radius: 3px; overflow: hidden; }
+.bar-fill { height: 100%; background: #0e6b5c; border-radius: 3px; }
+.bars li:nth-child(2) .bar-fill { background: #d9481c; }
+.bars li:nth-child(3) .bar-fill { background: #c8932a; }
+.bars li:nth-child(4) .bar-fill { background: #3c7a70; }
+
+/* Regions table */
+.table-card { padding: 0; overflow-x: auto; }
+table.regions { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+.regions th, .regions td { padding: 10px 14px; text-align: left; border-bottom: 1px solid #e3e8e6; }
+.regions th { font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; color: #5a6b66; background: #f7f9f8; }
+.regions td:nth-child(3), .regions td:nth-child(4), .regions td:nth-child(5) { white-space: nowrap; }
+.regions tr:last-child td { border-bottom: 0; }
+.regions tbody tr:hover { background: #f7f9f8; }
+.empty { color: #5a6b66; }
+
+/* Sources */
+.sources { list-style: none; margin: 0; padding: 0; }
+.sources li { padding: 10px 0; border-top: 1px solid #e3e8e6; font-size: 14.5px; line-height: 1.5; }
+.sources li:first-child { border-top: 0; }
+
+/* Footer */
+footer { border-top: 1px solid #d7dedb; color: #5a6b66; font-size: 13.5px; padding: 18px 0 28px; }
+footer a { color: #5a6b66; }
+
+/* Phone */
+@media (max-width: 700px) {
+  body { font-size: 15px; }
+  .wrap { padding: 0 14px; }
+  .head-row { gap: 8px; padding-top: 10px; padding-bottom: 10px; }
+  nav a { font-size: 13px; padding: 4px 7px; }
+  main { padding: 20px 14px 32px; }
+  h1 { font-size: 27px; }
+  .lede { font-size: 16px; }
+  .stats { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .stat-value { font-size: 24px; }
+  .card { padding: 14px 14px; }
+  .chart { height: 180px; }
+  .donut { width: 240px; height: 240px; margin: 0 auto; }
+  .pairs div { flex-direction: column; gap: 2px; }
+  .pairs dd { text-align: left; white-space: normal; }
+  .filter-label input { width: 160px; }
+  .bar-head { flex-direction: column; gap: 0; }
+}
